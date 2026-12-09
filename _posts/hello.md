@@ -1,3 +1,0 @@
-# First post
-
-It begins
